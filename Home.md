@@ -13,3 +13,6 @@ create donation :
 	"_token":"TaMxNlW7WpQKSz3qQAGCBP7Q7ONkCIcgCikO2vJU"
 }
 ```
+
+get donations for an user : 
+`GET : api/donation/user/{user}`
