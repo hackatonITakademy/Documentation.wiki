@@ -1,10 +1,10 @@
 Welcome to the Documentation wiki!
 
 Get All donations : 
-`GET : http://api.hackaton.lan/api/donation`
+`GET : api/donation`
 
 create donation : 
-`POST : http://api.hackaton.lan/api/donation`
+`POST : api/donation`
 ```javascript
 {
 	"user_id":1,
