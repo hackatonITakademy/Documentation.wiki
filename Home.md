@@ -4,8 +4,8 @@ Get All donations :
 `GET : api/donation`
 
 create donation : 
-`POST : api/donation`
 ```javascript
+// POST : api/donation
 {
 	"user_id":1,
 	"currency_id":1,
